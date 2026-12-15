@@ -41,7 +41,7 @@ module.exports = handler({
     <h2>Cuánto tarda y cuánto cuesta</h2>
     <p>Los proyectos más pequeños parten de 1.500 € + IVA y se entregan en 7-10 días hábiles (plan Starter); los de mayor alcance, en 2-4 semanas (plan Growth). Tras el diagnóstico gratuito recibes un alcance por escrito y un importe cerrado. Método completo en <a href="/presupuesto-automatizacion-ia">cómo presupuestamos</a>.</p>
 `,
-  projectsHeading: 'Un cliente en la Región de Murcia',
+  projectsHeading: 'Clientes en la Región de Murcia',
   projects: [{
     title: 'Goala, agencia de marketing de Yecla',
     paragraphs: [
@@ -49,6 +49,13 @@ module.exports = handler({
     ],
     href: '/blog/caso-de-exito-goala-informes-ads-ia',
     cta: 'Leer el caso de Goala completo',
+  }, {
+    title: 'VickFlex Descanso, fabricante de colchones',
+    paragraphs: [
+      'VickFlex Descanso vende colchones por su web de WooCommerce. Le entregamos un recomendador de colchones por cuestionario de seis preguntas, sin IA generativa, y un seguimiento de envíos por número de albarán, con MRW comprobado con envíos reales. El proyecto se entregó en noviembre de 2026.',
+    ],
+    href: '/blog/caso-vickflex-recomendador-colchones-seguimiento-envios',
+    cta: 'Leer el caso VickFlex completo',
   }],
   faq: [
     {
