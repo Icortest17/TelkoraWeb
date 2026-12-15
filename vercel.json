@@ -58,6 +58,18 @@
       "destination": "/api/pagina?page=presupuesto-automatizacion-ia"
     },
     {
+      "source": "/chatbot-ia-zaragoza",
+      "destination": "/api/pagina?page=chatbot-ia-zaragoza"
+    },
+    {
+      "source": "/automatizacion-marketing-zaragoza",
+      "destination": "/api/pagina?page=automatizacion-marketing-zaragoza"
+    },
+    {
+      "source": "/agentes-ia-zaragoza",
+      "destination": "/api/pagina?page=agentes-ia-zaragoza"
+    },
+    {
       "source": "/sobre-telkora",
       "destination": "/api/pagina?page=sobre-telkora"
     }
