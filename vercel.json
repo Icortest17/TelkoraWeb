@@ -30,6 +30,10 @@
       "destination": "/api/yecla"
     },
     {
+      "source": "/automatizacion-ia-murcia",
+      "destination": "/api/murcia"
+    },
+    {
       "source": "/automatizacion-ia-carinena",
       "destination": "/api/carinena"
     },

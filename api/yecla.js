@@ -3,7 +3,7 @@ const { handler } = require('../lib/localPage');
 module.exports = handler({
   path: '/automatizacion-ia-yecla',
   title: 'Automatización con IA en Yecla (Murcia) | Telkora',
-  description: 'Chatbots, WhatsApp, informes e integraciones con IA para empresas de Yecla y la Región de Murcia. Diagnóstico gratuito de 30 minutos y un cliente real en Yecla.',
+  description: 'Chatbots, WhatsApp, CRM, informes e integraciones con IA para empresas de Yecla y la Región de Murcia. Cliente real en Yecla. Diagnóstico gratuito de 30 minutos.',
   breadcrumb: 'Automatización con IA en Yecla',
   eyebrow: 'Yecla y Región de Murcia',
   h1: 'Automatización con IA para empresas en Yecla',
@@ -16,6 +16,43 @@ module.exports = handler({
     'CRM automatizado y seguimiento de leads.',
     'Integraciones entre las herramientas que ya usas (n8n, Make, Google Sheets, HubSpot, WhatsApp Business y más).',
   ],
+  extra: `
+    <h2>Qué es automatizar procesos con IA</h2>
+    <p>Automatizar con IA es conseguir que una tarea repetitiva se haga sola: contestar la misma pregunta por WhatsApp, pasar un pedido del correo al programa de gestión, avisar al comercial cuando entra un contacto o preparar el informe del mes. La IA aporta lo que antes requería a una persona (entender un mensaje escrito de otra forma, redactar una respuesta, resumir un documento) y la automatización conecta tus programas y lanza los avisos.</p>
+    <p>No sustituye a tu equipo: le quita las tareas mecánicas y avisa a una persona cuando el caso lo requiere.</p>
+
+    <h2>Qué pueden automatizar las empresas de Yecla</h2>
+    <p>Yecla tiene una industria del mueble muy potente, bodegas con denominación de origen, comercio, servicios y empresas agrícolas. Son ejemplos de uso habituales en ese tipo de negocios; no son clientes nuestros, salvo Goala, que se indica abajo.</p>
+    <ul>
+      <li><strong>Fabricantes y proveedores de mueble:</strong> peticiones de presupuesto y pedidos que llegan por email o WhatsApp, ordenados y volcados en una hoja o en tu programa de gestión sin teclearlos otra vez; avisos de estado de pedido a clientes y distribuidores.</li>
+      <li><strong>Bodegas y enoturismo:</strong> reservas de visitas y catas, preguntas sobre horarios y precios por WhatsApp y confirmaciones automáticas.</li>
+      <li><strong>Comercio y tiendas online:</strong> dudas de producto, stock y envíos; seguimiento de pedidos. Más en <a href="/asistente-ia-tienda-online">asistente con IA para tiendas online</a>.</li>
+      <li><strong>Empresas de servicios y despachos:</strong> primera atención a clientes nuevos, recogida de documentación y recordatorios de citas o plazos.</li>
+      <li><strong>Agencias de marketing y consultoras:</strong> informes periódicos para clientes con los datos ya extraídos y el análisis redactado, como en el caso de Goala. Ver <a href="/informes-automaticos-ia">informes automáticos con IA</a>.</li>
+      <li><strong>Empresas con varios programas:</strong> conectar hojas de cálculo, CRM, correo y WhatsApp con <a href="/integraciones-n8n">integraciones con n8n</a>.</li>
+    </ul>
+
+    <h2>Chatbot inteligente con IA para empresas de Yecla y Murcia</h2>
+    <p>Un chatbot con IA responde a tus clientes por WhatsApp, web o email con la información real de tu negocio, recoge reservas y datos de contacto y pasa la conversación a una persona cuando el caso lo requiere. Se identifica como IA desde el primer mensaje. Más en <a href="/chatbots-whatsapp-ia">chatbots y WhatsApp con IA</a>.</p>
+
+    <h2>Automatización de marketing y seguimiento de contactos</h2>
+    <p>Conectamos formularios, WhatsApp y campañas con tu CRM para que cada contacto reciba seguimiento y el comercial reciba un aviso cuando esté listo para hablar. No gestionamos campañas de publicidad ni hacemos SEO para terceros: automatizamos lo que ocurre alrededor. Detalle en <a href="/automatizacion-crm-ia">CRM automatizado y seguimiento de leads</a>.</p>
+
+    <h2>Por dónde empezar: qué automatizar primero</h2>
+    <ol>
+      <li><strong>Lo que se repite todos los días</strong> y siempre se hace igual (preguntas frecuentes, confirmaciones, avisos).</li>
+      <li><strong>Lo que se pierde</strong> por falta de tiempo: contactos sin seguimiento, consultas fuera de horario.</li>
+      <li><strong>Lo que copias a mano</strong> de un programa a otro.</li>
+      <li><strong>Los informes</strong> con los mismos datos cada semana o cada mes.</li>
+    </ol>
+    <p>Lo que no automatizamos son las decisiones que requieren criterio o relación personal. En el diagnóstico gratuito te decimos qué compensa y qué no, aunque eso signifique que no necesites un proyecto.</p>
+
+    <h2>Cómo trabajamos con empresas de Yecla</h2>
+    <p>Todo es por videollamada y los sistemas funcionan en la nube, así que no necesitas que nos desplacemos. Primero un diagnóstico gratuito de 30 minutos; después un alcance por escrito y un presupuesto cerrado. Los plazos son de 7-10 días hábiles (plan Starter) o 2-4 semanas (plan Growth). Los costes de terceros (modelos de IA, WhatsApp, servidor) se pagan según el uso real, sin margen de Telkora. El método completo está en <a href="/presupuesto-automatizacion-ia">cómo presupuestamos</a>.</p>
+
+    <h2>Ayudas para implantar IA en la Región de Murcia</h2>
+    <p>El Instituto de Fomento de la Región de Murcia (INFO) convoca ayudas para que pymes y autónomos implanten soluciones digitales, como el Cheque TIC 2026. Consulta qué cubre y si te encaja en <a href="/subvencion-ia-murcia">subvención para implantar IA en Murcia</a>. Comprueba siempre las bases oficiales vigentes.</p>
+`,
   projectsHeading: 'Un cliente en Yecla',
   projects: [{
     title: 'Goala, agencia de marketing de Yecla',
@@ -43,9 +80,26 @@ module.exports = handler({
       q: '¿Qué pasa con los datos de mi empresa?',
       a: 'Documentamos qué datos trata cada sistema y con qué proveedores, cumplimos el RGPD y los asistentes conversacionales se identifican como IA desde el primer mensaje.',
     },
+    {
+      q: '¿Hay empresas de automatización con IA en Yecla?',
+      a: 'Telkora trabaja con empresas de Yecla en remoto y tiene un cliente allí, la agencia Goala. Si prefieres comparar, te recomendamos pedir diagnóstico a dos o tres proveedores y fijarte en casos reales, en el alcance por escrito y en cómo calculan el precio.',
+    },
+    {
+      q: '¿Puedo tener un chatbot de WhatsApp con IA para mi negocio en Yecla?',
+      a: 'Sí. Usamos la API oficial de WhatsApp Business. El asistente responde con la información de tu negocio, recoge reservas o datos y avisa a una persona cuando hace falta. Se identifica como IA en el primer mensaje.',
+    },
+    {
+      q: '¿Hacéis SEO o desarrollo web en Yecla?',
+      a: 'No: nos dedicamos a automatizar procesos con IA (chatbots, WhatsApp, CRM, informes e integraciones). Si necesitas web o SEO, podemos conectar el formulario y los contactos de tu web con tu CRM y tu WhatsApp.',
+    },
+    {
+      q: '¿Hay ayudas para implantar IA en la Región de Murcia?',
+      a: 'El INFO convoca ayudas como el Cheque TIC para que pymes y autónomos incorporen soluciones digitales. Explicamos qué cubre y cómo comprobarlo en <a href="/subvencion-ia-murcia">subvención para implantar IA en Murcia</a>.',
+    },
   ],
   closing: 'Si tu empresa en Yecla o en la Región de Murcia dedica horas a tareas repetitivas, cuéntanoslo.',
   related: [
+    { href: '/automatizacion-ia-murcia', label: 'Automatización con IA en la Región de Murcia' },
     { href: '/automatizacion-ia-zaragoza', label: 'Automatización con IA en Zaragoza' },
     { href: '/automatizacion-ia-carinena', label: 'Automatización con IA en Cariñena' },
     { href: '/blog/caso-de-exito-goala-informes-ads-ia', label: 'Caso Goala (Yecla)' },
