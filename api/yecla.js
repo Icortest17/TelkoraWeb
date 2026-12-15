@@ -53,7 +53,7 @@ module.exports = handler({
     <h2>Ayudas para implantar IA en la Región de Murcia</h2>
     <p>El Instituto de Fomento de la Región de Murcia (INFO) convoca ayudas para que pymes y autónomos implanten soluciones digitales, como el Cheque TIC 2026. Consulta qué cubre y si te encaja en <a href="/subvencion-ia-murcia">subvención para implantar IA en Murcia</a>. Comprueba siempre las bases oficiales vigentes.</p>
 `,
-  projectsHeading: 'Un cliente en Yecla',
+  projectsHeading: 'Clientes en Yecla',
   projects: [{
     title: 'Goala, agencia de marketing de Yecla',
     paragraphs: [
@@ -62,6 +62,14 @@ module.exports = handler({
     ],
     href: '/blog/caso-de-exito-goala-informes-ads-ia',
     cta: 'Leer el caso de Goala completo',
+  }, {
+    title: 'VickFlex Descanso, fabricante de colchones',
+    paragraphs: [
+      'VickFlex Descanso es un fabricante de colchones que vende en su web de WooCommerce. Le entregamos dos sistemas conectados con n8n: un recomendador que, con seis preguntas (firmeza, tamaño, presupuesto y postura), propone un colchón de cada gama del catálogo, y un seguimiento de envíos en el que el cliente introduce su número de albarán y recibe el estado de la entrega.',
+      'El catálogo se sincroniza cada mes desde la web y el recomendador no usa IA generativa: son reglas claras que el cliente puede revisar. El proyecto se entregó en noviembre de 2026, con guía de instalación y un widget de un solo fragmento HTML para la web.',
+    ],
+    href: '/asistente-ia-tienda-online',
+    cta: 'Ver cómo funciona el asistente para tiendas online',
   }],
   faq: [
     {
